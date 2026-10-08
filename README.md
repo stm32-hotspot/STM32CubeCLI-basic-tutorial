@@ -22,7 +22,7 @@ The board is configured as a custom target. This repository does not provide boa
 
 ## Install STM32CubeCLI
 
-Install STM32CubeCLI by following the [installation guide](https://docs.example.com/stm32cubecli/installation). This is a placeholder link for the forthcoming STM32CubeCLI documentation portal and will be updated when the portal is online.
+Install STM32CubeCLI by following the [installation guide](https://dev.st.com/stm32cube-docs/stm32cubecli/latest/en/docs/markup/STM32CubeCLI_Getting_Started/STM32CubeCLI_Installation.html).
 
 ## Get the Project
 
